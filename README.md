@@ -13,3 +13,11 @@ EN/中文 switches both pages. Catalog filters only active products. Product upl
 ## Replaceable material
 
 Hero: 1200 × 1000 product/factory photo, currently an explicitly labeled illustrative SVG valve. Product images: 900 × 700 transparent or neutral background, editable in admin. Replace all demo specifications, capability claims and illustrative export routes with verified factory data before publication. No customer logos or testimonials are fabricated.
+
+## Public deployment
+
+Website: https://bbj114.github.io/valve-demo/
+Admin demo: https://bbj114.github.io/valve-demo/admin/
+Repository: https://github.com/bbj114/valve-demo (public source).
+
+Every push to main runs the build and automatically publishes dist using GitHub Actions / Pages. After edits: review changes, commit them, then run npm run deploy (build + push). The deploy command publishes committed changes only. The Windows deployment launcher runs the same command. GitHub Pages is configured for public HTTPS access without visitor login. Local admin data remains browser-local.
