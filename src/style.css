@@ -60,3 +60,6 @@
 .map-labels{fill:var(--navy);font:14px var(--font-body)}
 .globe-origin{bottom:var(--space-xs);white-space:nowrap;background:var(--surface);font-size:11px}
 @media(max-width:450px){.hero-visual .visual-caption{font-size:10px}.hero-visual .visual-caption span+span{font-size:9px}.globe-origin{font-size:10px}}
+
+/* Delivery: a compact Chinese inquiry subtitle fits a desktop column. */
+@media(min-width:801px){:lang(zh-CN) .inquiry-grid>div>p{max-width:none;white-space:nowrap;font-size:14px}}
