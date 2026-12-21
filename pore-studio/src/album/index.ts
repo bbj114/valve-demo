@@ -1,1 +1,0 @@
-export function save(image:string){const a=JSON.parse(localStorage.getItem('pore-album')||'[]');a.unshift(image);localStorage.setItem('pore-album',JSON.stringify(a.slice(0,12)))}export function photos():string[]{return JSON.parse(localStorage.getItem('pore-album')||'[]')}

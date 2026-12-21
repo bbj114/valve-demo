@@ -24,15 +24,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npm ci
-        working-directory: pore-studio
-      - run: npm run build
-        working-directory: pore-studio
-      - run: mkdir -p dist/pore-studio && cp -r pore-studio/dist/. dist/pore-studio/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
       - uses: actions/deploy-pages@v4
         id: deployment
+
 
